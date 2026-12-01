@@ -98,6 +98,8 @@ Tools that automate the building and testing of projects in C.
   is one of the most widely used build systems (configure && make). [GPL-1.0-or-later][335]
 * [Autotools project skeleton][584] - A simple autotools skeleton (template) to quickly bootstrap
   new projects. [``BSD-2-Clause``][BSD-2-Clause]
+* [CLAP][712] - Command-line frontend that sets up a Zig/Clang toolchain and builds C and
+  C++ source files or CMake projects. [``MIT``][MIT]
 * [CMake][329] - Cross-platform family of tools designed to build, package and test
   software. [``BSD-3-Clause``][BSD-3-Clause]
 * [GNU Make][324] - Tool which controls the generation of executables and other
@@ -1858,3 +1860,4 @@ support for C.
 [709]: https://github.com/an-dr/microlog
 [710]: https://github.com/Nouridin/vfs_pipe
 [711]: https://github.com/mainak55512/flint
+[712]: https://github.com/BRATAN-CORP/clap
