@@ -74,6 +74,7 @@ Computer vision, neural nets, machine learning, and other similar things.
 Basically, if your university calls it AI, it lives here.
 
 * [ccv][195] - C-based/Cached/Core Computer Vision library; modern computer
+* [CISA KEV and NVD CVE MCP](https://www.mcpstamp.com/free-servers/cisa-kev-nvd-cve-vulnerability-mcp/) - Open MCP server for checking CISA KEV entries and NVD CVE records for C libraries.
   vision. [``BSD-3-Clause``][BSD-3-Clause]
 * [Cranium][525] - Portable, header-only ANN library in C99. [``MIT``][MIT]
 * [FANN][325] - Fast Artifical Neural Network library; an implementation of
