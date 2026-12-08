@@ -187,7 +187,7 @@ Compilers, as well as compiler- and compilation-related tooling.
 
 * [cchan][243] - Small library for channel constructs for inter-thread
   communication. Public domain.
-* [cc_task][712] - Lightweight C coroutine library (stackless and stackful) with async/await and closures, fitting in a single CPU cache line with no libc dependency. [``Apache-2.0``][Apache-2.0]
+* [cc_task][712] - Async/await C coroutines with closures, fitting in a single CPU cache line. [``Apache-2.0``][Apache-2.0].
 * [checkedthreads][465] - A simple library for
   parallelism, with built-in checking for race conditions. [``BSD-2-Clause``][BSD-2-Clause]
 * [ck][242] - Concurrency primitives, safe memory reclamation mechanisms and
