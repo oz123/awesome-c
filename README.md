@@ -685,6 +685,8 @@ comprehensive and high-level, you may want the Web Frameworks section.
   C. [``GPL-3.0-only``][GPL-3.0-only]
 * [czmq][226] - High-level binding for ZeroMQ. [``MPL-2.0``][MPL-2.0]
 * [Dyad.c][554] - Lightweight, easy, asynchronous networking library. [``MIT``][MIT]
+* [Gabriel][712] - HTTP client for iOS and macOS on top of libcurl, with HTTP/2,
+  HTTP/3 and WebSockets. [``MIT``][MIT]
 * [GNU adns][155] - Advanced, easy-to-use, asynch-capable DNS client library
   and utilities. [``GPL-3.0-or-later``][GPL-3.0-or-later]
 * [gumbo-parser][196] - HTML5 parsing library in C99.
@@ -1858,3 +1860,4 @@ support for C.
 [709]: https://github.com/an-dr/microlog
 [710]: https://github.com/Nouridin/vfs_pipe
 [711]: https://github.com/mainak55512/flint
+[712]: https://github.com/sjapi/Gabriel
