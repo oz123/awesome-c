@@ -400,6 +400,8 @@ Big libraries that provide data structures and other stuff you expect of a
   structures. [``GPL-2.0-only``][GPL-2.0-only]
 * [libU][28] - Small library of basic utilities, including memory allocation,
   string manipulation and logging. [``BSD-3-Clause``][BSD-3-Clause]
+* [megh][712] - Zero-dependency C11 foundation library providing arenas,
+  concurrency primitives, sockets, JSON, and HTTP/1.1. [``MIT``][MIT]
 * [PBL][346] - Large library of utilities, featuring data structures, among
   other things. [``LGPL-2.1-or-later``][LGPL-2.1-or-later]
 * [plibsys][588] - Cross-platform system C library. Zero third-party dependencies, uses only native system calls. [``MIT``][MIT]
@@ -1858,3 +1860,4 @@ support for C.
 [709]: https://github.com/an-dr/microlog
 [710]: https://github.com/Nouridin/vfs_pipe
 [711]: https://github.com/mainak55512/flint
+[712]: https://github.com/Exploidus/megh
