@@ -76,6 +76,9 @@ Basically, if your university calls it AI, it lives here.
 * [ccv][195] - C-based/Cached/Core Computer Vision library; modern computer
   vision. [``BSD-3-Clause``][BSD-3-Clause]
 * [Cranium][525] - Portable, header-only ANN library in C99. [``MIT``][MIT]
+* [DecisionGator][712] - Shared library with a C API that answers a yes/no
+  question about English text, or picks one option, offline on CPU.
+  [``Apache-2.0``][Apache-2.0]
 * [FANN][325] - Fast Artifical Neural Network library; an implementation of
   neural networks. [``GPL-2.0-only``][GPL-2.0-only]
 * [Genann][412] - Simple ANN in C89, without additional dependencies. [``Zlib``][Zlib]
@@ -1858,3 +1861,4 @@ support for C.
 [709]: https://github.com/an-dr/microlog
 [710]: https://github.com/Nouridin/vfs_pipe
 [711]: https://github.com/mainak55512/flint
+[712]: https://DecisionGator.com/
