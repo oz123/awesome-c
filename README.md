@@ -960,6 +960,7 @@ This includes libraries for things like XML, JSON, CSV, and other similar format
 
 ## Signal Processing ##
 
+* [ChirpMotion][712] - C17 command-line analyzer for 48 kHz PCM16 acoustic FMCW chirps on macOS and Linux. [``MIT``][MIT]
 * [libsigrok][601] -  signal analysis software suite that supports various
 device types (such as logic analyzers, oscilloscopes, multimeters, and more). [``GPL``][GPL]
 
@@ -1858,3 +1859,4 @@ support for C.
 [709]: https://github.com/an-dr/microlog
 [710]: https://github.com/Nouridin/vfs_pipe
 [711]: https://github.com/mainak55512/flint
+[712]: https://github.com/nazeeh111/ChirpMotion
