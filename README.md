@@ -373,6 +373,7 @@ elsewhere. Besides, whatever you use most likely supports C anyway.
 ## Embeddable Scripting Engines
 
 When C isn't the right solution, or when you need a more dynamic configration engine:
+* [Core-7 Protocol](https://github.com/testcar26-hash/core7-protocol) - Deterministic 7-operator C99 control runtime (`1,193 bytes` static SRAM, zero `malloc`) for executing compact LLM logic and transactional rollbacks on constrained MCUs. MIT.
 
 * [Duktape][591] - Embeddable Javascript engine with a focus on portability and compact footprint [``MIT``][MIT].
 * [MetaCall][607] - Cross-platform Polyglot Runtime which supports NodeJS, JavaScript, TypeScript, Python, Ruby, C#, Wasm, Java, Cobol and more. [``Apache-2.0``][Apache-2.0]
