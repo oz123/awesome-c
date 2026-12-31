@@ -662,6 +662,8 @@ to do with managing C memory lives here.
 * [FFMPEG][63] - Complete, cross-platform solution to record, convert and
   stream audio and video. [``LGPL-2.1-or-later``][LGPL-2.1-or-later]
 * [GStreamer][123] - Framework for audio and visual media. [``LGPL-2.1-or-later``][LGPL-2.1-or-later]
+* [Kanti TTS][712] - Offline English text to speech in C99. The engine and the
+  voice are 254 KB together. [``Apache-2.0``][Apache-2.0]
 * [libmpv][348] - Music-playing library. [``GPL-2.0-or-later``][GPL-2.0-or-later]
 * [libsndfile][458] - Library for reading and writing sound files. Supports
   many formats. [``LGPL-2.1-only``][LGPL-2.1-only] or
@@ -1858,3 +1860,4 @@ support for C.
 [709]: https://github.com/an-dr/microlog
 [710]: https://github.com/Nouridin/vfs_pipe
 [711]: https://github.com/mainak55512/flint
+[712]: https://kantiai.com/?utm_source=awesome-c
