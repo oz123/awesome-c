@@ -344,6 +344,7 @@ work.
 * [Owi][707] - A symbolic execution tool ([paper][708]) [``AGPL-3.0-or-later``][AGPL-3.0-or-later]
 * [rr][95] - Debugger that records non-deterministic executions to allow for
   deterministic debugging. [``BSD-2-Clause``][BSD-2-Clause]
+* [tiny-tools][712] - Ten small zero-dependency C command-line utilities for Linux debugging and system inspection. [``MIT``][MIT]
 * [Valgrind][85] - Range of dynamic analysis tools, including a leak
   checker. [``GPL-2.0-only``][GPL-2.0-only]
 * [vfs-pipe][710] - One-header library to expose internal C variables as a virtual filesystem for live inspection and tuning. [``MIT``][MIT]
@@ -1858,3 +1859,4 @@ support for C.
 [709]: https://github.com/an-dr/microlog
 [710]: https://github.com/Nouridin/vfs_pipe
 [711]: https://github.com/mainak55512/flint
+[712]: https://github.com
