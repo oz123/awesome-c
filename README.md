@@ -115,6 +115,7 @@ Tools that automate the building and testing of projects in C.
 
 Compilers, as well as compiler- and compilation-related tooling.
 
+* [AugLang][712] - Self-compiled typed systems language compiler emitting hardened C11 PIEs and direct zero-libc x86-64/AArch64 static ELFs. [``Apache-2.0``][Apache-2.0]
 * [ccache][466] - Compiler cache designed to speed up recompilation. [``GPL-3.0-or-later``][GPL-3.0-or-later]
 * [Clang][38] - Compiler for LLVM. Supports C11. [``NCSA``][NCSA]
 * [cproc][574] - A C11 compiler using QBE as a backend. [``ISC``][ISC]
@@ -1858,3 +1859,4 @@ support for C.
 [709]: https://github.com/an-dr/microlog
 [710]: https://github.com/Nouridin/vfs_pipe
 [711]: https://github.com/mainak55512/flint
+[712]: https://augmentationai.com/news/auglang-v3-0-0-and-sovereign-stack/
